@@ -5,7 +5,7 @@ Fixed rules: buy ₹1,000 at minute 15 after graduation; filters = liquidity ≥
 - Plan B: sell half at +100% (₹1,000 back), rest at +200%.
 Day = IST date the coin graduated. Coins younger than 26 h are checked with live prices ("so far"). Completed days are locked once published.
 
-Updated 30 Nov 2026, 8:45 PM IST.
+Updated 1 Dec 2026, 11:15 PM IST.
 
 ## Main: your live rule (spot within 5 min, buy at minute 15–20, filters as seen at that moment)
 | Day | Coins | A: won | A: avg back | A: profit | B: won | B: avg back | B: profit |
@@ -29,7 +29,7 @@ Updated 30 Nov 2026, 8:45 PM IST.
 | 26 Nov | 3 | 67% | ₹1,290 | +₹871 | 33% | ₹939 | −₹182 |
 | 27 Nov | 4 | 25% | ₹943 | −₹227 | 0% | ₹735 | −₹1,060 |
 | 28 Nov | 1 | 0% | ₹735 | −₹265 | 0% | ₹735 | −₹265 |
-| 29 Nov (so far) | 1 | 0% | ₹735 | −₹265 | 0% | ₹735 | −₹265 |
+| 29 Nov | 1 | 0% | ₹735 | −₹265 | 0% | ₹735 | −₹265 |
 | **All days** | **47** | **32%** | **₹1,001** | **+₹40** | **19%** | **₹908** | **−₹4,302** |
 Days with no row had no coin passing inside the 15–20 minute window.
 
